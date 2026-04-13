@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultralitix | Expert Data Science & Machine Learning Consultancy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg { background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%); }
+    .section-padding { padding: 5rem 0; }
+    .nav-link { transition: all 0.3s; }
+    .nav-link:hover { color: #22d3ee; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-slate-950/90 backdrop-blur-md z-50 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 bg-cyan-500 rounded-xl flex items-center justify-center text-slate-950 font-bold text-2xl">U</div>
+        <span class="text-2xl font-semibold tracking-tight">Ultralitix</span>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#approach" class="nav-link">Our Approach</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="#contact" class="bg-cyan-500 hover:bg-cyan-400 transition text-slate-950 px-6 py-2.5 rounded-full font-semibold text-sm">Get in touch</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <h1 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter">
+          High-performance<br>AI &amp; Data Systems
+        </h1>
+        <p class="text-xl text-slate-400 max-w-lg">
+          Ultralitix delivers production-ready machine learning, computer vision, big data pipelines, and geospatial solutions. 
+          A UK LTD company built for reliability and speed.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="bg-white text-slate-950 px-8 py-4 rounded-2xl font-semibold flex items-center gap-2 hover:bg-slate-100 transition">
+            Start a project <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#expertise" class="border border-slate-700 hover:border-slate-500 px-8 py-4 rounded-2xl font-medium transition">
+            Explore expertise
+          </a>
+        </div>
+        <div class="flex items-center gap-8 text-sm pt-6">
+          <div>
+            <div class="text-cyan-400 font-mono text-3xl">Rust + Python</div>
+            <div class="text-slate-500">Performance-first stack</div>
+          </div>
+          <div class="h-10 w-px bg-slate-800"></div>
+          <div class="flex gap-6">
+            <i class="fa-brands fa-python text-3xl text-yellow-400"></i>
+            <i class="fa-solid fa-rust text-3xl text-orange-500"></i>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="bg-gradient-to-br from-cyan-500/10 to-purple-500/10 p-8 rounded-3xl border border-slate-700">
+          <img src="https://picsum.photos/id/1015/800/600" alt="AI Visualization" class="rounded-2xl shadow-2xl">
+        </div>
+        <!-- Floating badges -->
+        <div class="absolute -top-6 -right-6 bg-slate-900 border border-slate-700 px-5 py-3 rounded-2xl shadow-xl">
+          <div class="flex items-center gap-3">
+            <div class="w-3 h-3 bg-emerald-400 rounded-full animate-pulse"></div>
+            <div>
+              <div class="text-xs text-emerald-400">Production systems</div>
+              <div class="font-semibold">Deployed at scale</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section-padding bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">What we deliver</h2>
+        <p class="text-slate-400 max-w-md mx-auto">End-to-end solutions in data science, machine learning, and AI infrastructure.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-slate-950 border border-slate-800 p-8 rounded-3xl hover:border-cyan-500 transition group">
+          <i class="fa-solid fa-eye text-4xl text-cyan-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Computer Vision</h3>
+          <p class="text-slate-400">Object detection, segmentation, image classification, and custom vision pipelines using state-of-the-art models.</p>
+          <ul class="mt-6 space-y-2 text-sm text-slate-400">
+            <li>• Real-time inference systems</li>
+            <li>• Medical &amp; industrial imaging</li>
+            <li>• Video analytics</li>
+          </ul>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 p-8 rounded-3xl hover:border-cyan-500 transition group">
+          <i class="fa-solid fa-brain text-4xl text-purple-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Machine Learning Systems</h3>
+          <p class="text-slate-400">From research prototypes to robust, scalable ML platforms with MLOps best practices.</p>
+          <ul class="mt-6 space-y-2 text-sm text-slate-400">
+            <li>• Model training &amp; optimization</li>
+            <li>• Recommendation engines</li>
+            <li>• Predictive analytics</li>
+          </ul>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 p-8 rounded-3xl hover:border-cyan-500 transition group">
+          <i class="fa-solid fa-database text-4xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Big Data &amp; Infrastructure</h3>
+          <p class="text-slate-400">High-performance data pipelines, ETL, and distributed systems for massive datasets.</p>
+          <ul class="mt-6 space-y-2 text-sm text-slate-400">
+            <li>• Rust-powered backends</li>
+            <li>• Cloud-native architectures</li>
+            <li>• Real-time streaming</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 text-center">
+        <p class="text-slate-400">Also experienced in <strong>GIS</strong>, routing optimization, and geospatial intelligence systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise -->
+  <section id="expertise" class="section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-12 gap-12 items-center">
+        <div class="md:col-span-5">
+          <h2 class="text-4xl font-bold mb-6">Performance-first AI engineering</h2>
+          <p class="text-slate-400 mb-8">
+            We combine deep research expertise with production engineering. Specializing in computer vision, large-scale ML systems, big data processing, and geospatial applications.
+          </p>
+          <div class="space-y-6">
+            <div class="flex gap-4">
+              <div class="text-cyan-400 text-2xl">🦀</div>
+              <div>
+                <div class="font-semibold">Rust for high-performance systems</div>
+                <div class="text-sm text-slate-500">Safe, blazing-fast backends and inference engines</div>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="text-yellow-400 text-2xl">🐍</div>
+              <div>
+                <div class="font-semibold">Python for rapid research &amp; prototyping</div>
+                <div class="text-sm text-slate-500">PyTorch, TensorFlow, scikit-learn ecosystems</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-7 bg-slate-900 p-8 rounded-3xl border border-slate-800">
+          <h3 class="font-semibold mb-6 text-lg flex items-center gap-3"><span class="text-cyan-400">•</span> Core Capabilities</h3>
+          <div class="grid grid-cols-2 gap-6 text-sm">
+            <div class="space-y-4">
+              <div>Computer Vision (YOLO, segmentation, OCR)</div>
+              <div>Deep Learning &amp; Generative AI</div>
+              <div>Time-series forecasting</div>
+              <div>Anomaly detection</div>
+            </div>
+            <div class="space-y-4">
+              <div>Big Data pipelines (Spark, Kafka, Polars)</div>
+              <div>GIS &amp; Routing optimization</div>
+              <div>MLOps &amp; model serving</div>
+              <div>Scalable cloud infrastructure</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section-padding bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Proven experience</h2>
+      <div class="max-w-4xl mx-auto">
+        <p class="text-center text-slate-400 mb-12 text-lg">
+          As a boutique LTD consultancy, we bring senior-level expertise gained through direct work with global leaders.
+        </p>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+            <div class="font-semibold text-lg mb-4">Previous collaborations include:</div>
+            <div class="flex flex-wrap gap-x-12 gap-y-6 text-slate-300">
+              <div>Google</div>
+              <div>PayPal</div>
+              <div>Booking.com</div>
+              <div>Shutterstock</div>
+              <!-- Add more if needed -->
+            </div>
+          </div>
+          <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+            <div class="font-semibold text-lg mb-4">Domain expertise</div>
+            <ul class="space-y-3 text-slate-400">
+              <li class="flex items-start gap-3"><span class="text-cyan-400 mt-1">→</span> Large-scale computer vision deployments</li>
+              <li class="flex items-start gap-3"><span class="text-cyan-400 mt-1">→</span> GIS platforms and advanced routing systems</li>
+              <li class="flex items-start gap-3"><span class="text-cyan-400 mt-1">→</span> Production ML systems handling millions of daily inferences</li>
+            </ul>
+          </div>
+        </div>
+        <p class="text-center text-xs text-slate-500 mt-12">
+          Note: Select projects were completed prior to founding Ultralitix.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section id="approach" class="section-padding">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Our approach</h2>
+      <p class="max-w-2xl mx-auto text-slate-400 mb-16">
+        Research-driven but delivery-focused. We prioritize robust, maintainable systems that deliver measurable business value.
+      </p>
+      <div class="inline-flex flex-col md:flex-row gap-8 text-left max-w-3xl mx-auto">
+        <div class="bg-slate-900 p-8 rounded-3xl flex-1 border border-slate-800">
+          <div class="text-cyan-400 text-sm font-mono mb-2">01</div>
+          <div class="font-semibold mb-2">Deep understanding</div>
+          <div class="text-slate-400">We start with your data, constraints, and success metrics — not assumptions.</div>
+        </div>
+        <div class="bg-slate-900 p-8 rounded-3xl flex-1 border border-slate-800">
+          <div class="text-cyan-400 text-sm font-mono mb-2">02</div>
+          <div class="font-semibold mb-2">Rapid iteration</div>
+          <div class="text-slate-400">Python for exploration, Rust for performance-critical components.</div>
+        </div>
+        <div class="bg-slate-900 p-8 rounded-3xl flex-1 border border-slate-800">
+          <div class="text-cyan-400 text-sm font-mono mb-2">03</div>
+          <div class="font-semibold mb-2">Production first</div>
+          <div class="text-slate-400">Monitoring, scalability, and long-term maintainability built in from day one.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" class="section-padding bg-gradient-to-b from-slate-900 to-slate-950">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Ready to build something exceptional?</h2>
+      <p class="text-slate-400 mb-10">
+        Whether you need a computer vision prototype, a full ML platform, or optimization of existing systems — let's talk.
+      </p>
+      <form class="space-y-6 text-left max-w-md mx-auto">
+        <input type="text" placeholder="Your name" class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500">
+        <input type="email" placeholder="Business email" class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500">
+        <textarea placeholder="Tell us about your project..." rows="5" class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500"></textarea>
+        <button type="submit" class="w-full bg-cyan-500 hover:bg-cyan-400 text-slate-950 py-5 rounded-2xl font-semibold transition">Send message</button>
+      </form>
+      <p class="text-xs text-slate-500 mt-8">Or email directly: hello@ultralitix.com (replace with your real email)</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 text-center text-slate-500 text-sm">
+      <p>© 2026 Ultralitix Ltd. All rights reserved.</p>
+      <p class="mt-2">A UK limited company specializing in high-performance AI and data systems.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        if (this.getAttribute('href') !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
